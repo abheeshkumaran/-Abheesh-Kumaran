@@ -6,7 +6,7 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      '/api': 'http://localhost:5000',
+      '/api': 'https://server-ten-nu-81.vercel.app',
     },
   },
 });
