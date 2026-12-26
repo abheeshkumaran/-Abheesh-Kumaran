@@ -1,29 +1,25 @@
-import Reveal from './Reveal.jsx';
-import SectionHeader from './SectionHeader.jsx';
+import Section from './Section.jsx';
+import { profile } from '../data/profile.js';
 
-export default function Education({ profile }) {
+export default function Education() {
   const { education, languages } = profile;
   return (
-    <section className="section" id="education">
-      <div className="container">
-        <SectionHeader index="05" label="Education" title="Background." />
-
-        <div className="edu">
-          <Reveal className="edu__block">
-            <p className="card__meta">{education.period}</p>
-            <h3>{education.title}</h3>
-            <p className="card__company">{education.place}</p>
-          </Reveal>
-          <Reveal delay={120} className="edu__block">
-            <p className="card__meta">Languages</p>
-            <ul className="edu__langs">
-              {languages.map((l) => (
-                <li key={l}>{l}</li>
-              ))}
-            </ul>
-          </Reveal>
+    <Section id="education" num="06" label="Education">
+      <div className="edu">
+        <div className="edu__block">
+          <p className="job__when">{education.period}</p>
+          <h3>{education.title}</h3>
+          <p>{education.place}</p>
+        </div>
+        <div className="edu__block">
+          <p className="job__when">Languages</p>
+          <ul className="langs">
+            {languages.map((l) => (
+              <li key={l}>{l}</li>
+            ))}
+          </ul>
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

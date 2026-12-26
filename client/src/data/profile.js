@@ -1,170 +1,157 @@
 // All portfolio content lives here.
-// Later this can be moved into MongoDB and served from the Express API
-// without changing the components - they only read this shape.
+// Positioning: project coordinator / junior project manager in Kochi.
+// Anything inside [square brackets] is a placeholder Abheesh still has to fill in;
+// the UI renders those in a highlighted span so they are impossible to miss.
 
 export const profile = {
   name: 'Abheesh Kumaran',
   firstName: 'Abheesh',
   lastName: 'Kumaran',
-  roles: ['Junior Project Manager', 'Project Coordinator', 'Business Development'],
+
+  // One title everywhere. No more three roles at once.
+  title: 'Project Coordinator',
+  city: 'Kochi',
   location: 'Kochi, Kerala',
+  eyebrow: 'Kochi, Kerala · Open to project coordinator roles',
+
+  lede:
+    'Two years building software, a year selling it, and now the coordination in between. I take a client\u2019s requirement, turn it into tasks a team can run, and follow it through to handover.',
+
+  email: 'abheeshkumaran7@gmail.com',
   phone: '+91 85906 89002',
   phoneHref: 'tel:+918590689002',
-  email: 'abheeshkumaran7@gmail.com',
-  // TODO: replace with your real LinkedIn profile URL
-  linkedin: 'https://www.linkedin.com/',
-  // The résumé is managed from the admin panel (double-click your name in the navbar).
-
-  intro:
-    'I connect clients, sales and development teams so projects move forward. With about two years in software development and a year in sales, I now lead business development at ProHostix.',
+  github: 'https://github.com/abheeshkumaran',
+  linkedin: '', // TODO: real profile URL, e.g. https://www.linkedin.com/in/...
+  linkedinPlaceholder: '[LinkedIn URL]',
 
   about: [
-    'I started as a developer, building interfaces and web applications with HTML, CSS, JavaScript, Django, Laravel and the MERN stack. A year on a showroom sales floor then taught me how to listen to customers and guide them to the right decision.',
-    'Today at ProHostix I bring both sides together: generating and following up on leads, running Meta lead campaigns, coordinating the sales team and still building web applications. I am looking for a Junior Project Manager, Project Coordinator or Business Development role where that mix is useful.',
+    'I started on the build side and moved to the client side. That combination is the whole point: I can sit in a client call and then sit with the developer without losing anything in translation.',
+    'Two years as a developer: frontend at Centre Source in Infopark, then full stack at Teligus Networks in Kochi, working in JavaScript, PHP and Laravel. After that a year on a showroom floor at Bajaj, where the job was listening to what a customer actually needed and explaining the options honestly.',
+    'Since June 2026 I have been at ProHostix, selling and delivering CRM, ERP, mobile app and website projects. I run the lead follow-ups, coordinate the sales team, keep the status of every enquiry visible, and still write code when the build needs a hand. I am looking for a project coordinator or junior project manager role in Kochi where both sides of that are useful.',
   ],
 
-  stats: [
-    { value: '2', suffix: 'yrs', label: 'Software development' },
-    { value: '1', suffix: 'yr', label: 'Sales experience' },
-    { value: '4', suffix: '', label: 'Companies worked with' },
-    { value: '3', suffix: '', label: 'Languages spoken' },
+  // The coordination evidence the old site was missing.
+  process: [
+    {
+      num: '01',
+      title: 'Intake',
+      text: 'First call with the client: what they need, what they think they need, the budget and the date. I write it in plain language and read it back before anything is quoted. Coming from sales, I ask the awkward questions early instead of at delivery.',
+    },
+    {
+      num: '02',
+      title: 'Plan',
+      textBefore:
+        'Break the work into tasks, put them in ',
+      placeholder: '[Trello / Jira / whichever you use]',
+      textAfter:
+        ', give each one an owner and a date, and agree what "done" means before work starts. A plan nobody can read is not a plan.',
+    },
+    {
+      num: '03',
+      title: 'Run',
+      text: 'Daily follow-ups and one place where status lives. Developers get decisions, not forwarded messages. The client gets a straight answer on dates, including when the answer is bad news.',
+    },
+    {
+      num: '04',
+      title: 'Handover',
+      text: 'Walk the client through what was built, get the sign-off in writing, hand over logins and documentation, then check back a week later for what broke.',
+    },
   ],
 
-  strengths: [
-    {
-      title: 'Coordination',
-      text: 'Keeping the team aligned, tracking tasks and following up until the work is done.',
-    },
-    {
-      title: 'Client communication',
-      text: 'Understanding what a client needs and explaining options clearly, from first call to closing.',
-    },
-    {
-      title: 'Technical understanding',
-      text: 'A developer background, so I can talk to engineers in their terms and scope work realistically.',
-    },
-  ],
-
+  // Newest first. The Nov 2025 - Jun 2026 gap is a visible row, not a hole.
   experience: [
     {
       role: 'Software Developer & Business Development',
-      company: 'ProHostix (IITS)',
-      period: 'June 2026 - Present',
+      org: 'ProHostix (IITS), Kochi',
+      when: 'Jun 2026 – Present',
       current: true,
       points: [
-        'Sell IT solutions including CRM, ERP, mobile apps and websites, with a focus on the Indian market.',
-        'Generate and track cold leads and follow up to convert them.',
-        'Coordinate the sales team.',
+        'Sell IT solutions — CRM, ERP, mobile apps and websites — to clients in the Indian market.',
+        'Generate and track cold leads, and follow up until each one is either converted or closed.',
+        'Coordinate the sales team: who is on which enquiry, and what is waiting on what.',
         'Run Meta lead-generation campaigns and social media marketing for software products.',
-        'Develop web applications and software using the MERN stack.',
+        'Build web applications on the MERN stack when the delivery team needs the extra pair of hands.',
       ],
     },
     {
+      role: 'Career break',
+      org: '',
+      when: 'Nov 2025 – Jun 2026',
+      gap: true,
+      note: '[One line on what you were doing here]',
+      points: [],
+    },
+    {
       role: 'Junior Full Stack Developer (Trainee)',
-      company: 'Teligus Networks, Kochi',
-      period: 'June 2025 - November 2025',
+      org: 'Teligus Networks, Kochi',
+      when: 'Jun 2025 – Nov 2025',
       points: [
-        'Developed software using PHP and Laravel.',
-        'Added AJAX features to improve user experience.',
+        'Developed software in PHP and Laravel.',
+        'Added AJAX features to improve how the interface responded.',
       ],
     },
     {
       role: 'Sales Executive',
-      company: 'Bajaj Showroom',
-      period: '2024 - 2025',
+      org: 'Bajaj Showroom',
+      when: '2024 – 2025',
       points: [
         'Handled showroom sales of Bajaj two-wheelers.',
-        'Helped customers compare options and choose a bike that suited their needs and budget.',
+        'Helped customers compare models and pick one that suited their use and budget.',
       ],
     },
     {
       role: 'Frontend Developer Trainee',
-      company: 'Centre Source, Infopark Kochi (WFH)',
-      period: 'November 2022 - November 2023',
-      points: ['Designed and developed responsive user interfaces with HTML, CSS, JavaScript and Bootstrap.'],
+      org: 'Centre Source, Infopark Kochi (remote)',
+      when: 'Nov 2022 – Nov 2023',
+      points: ['Designed and built responsive interfaces with HTML, CSS, JavaScript and Bootstrap.'],
     },
   ],
 
-  internships: [
-    {
-      role: 'Python Full Stack Intern',
-      company: 'Techolas, Kochi',
-      period: 'August 2024 - September 2025',
-      text: 'Developed web applications using Python and Django.',
-    },
-    {
-      role: 'Python & Django Intern',
-      company: 'Avodha',
-      period: '3 months, completed April 2024',
-      text: 'Completed Python and Django training with an overall score of 90.',
-    },
-  ],
-
+  // Running projects first — the role he is applying for.
   skills: [
     {
-      group: 'Coordination',
-      items: ['Team coordination', 'Client communication', 'Follow-ups', 'Task tracking'],
+      group: 'Running projects',
+      items: ['Team coordination', 'Client communication', 'Follow-ups', 'Task tracking', 'Requirement notes'],
     },
     {
-      group: 'Sales & Marketing',
-      items: [
-        'Sales',
-        'Lead generation',
-        'Cold leads & conversion',
-        'Social media marketing',
-        'Meta lead ads',
-        'Email outreach',
-      ],
+      group: 'Sales & marketing',
+      items: ['Sales', 'Lead generation', 'Cold leads & conversion', 'Social media marketing', 'Meta lead ads', 'Email outreach'],
     },
     {
       group: 'Technical',
-      items: [
-        'MERN stack',
-        'REST APIs',
-        'JavaScript',
-        'HTML & CSS',
-        'Bootstrap',
-        'jQuery',
-        'Python (Django)',
-        'PHP (Laravel)',
-        'SQL',
-        'PostgreSQL',
-      ],
+      items: ['MERN stack', 'REST APIs', 'JavaScript', 'HTML & CSS', 'Bootstrap', 'jQuery', 'Python (Django)', 'PHP (Laravel)', 'SQL', 'PostgreSQL'],
     },
-    {
-      group: 'Tools',
-      items: ['Microsoft Excel', 'Git'],
-    },
+    { group: 'Tools', items: ['Microsoft Excel', 'Git', 'GitHub'] },
   ],
 
+  // Real links only. The rental management system has no public repo, so no link.
   projects: [
     {
       title: 'Rentiva',
-      tag: 'Platform',
-      text: 'A platform for renting, leasing and selling cars, bikes, jeeps, land plots and more.',
-      // TODO: add the live link
-      link: '',
+      text: 'A rental and resale marketplace for cars, bikes, jeeps and land plots — listing, enquiry and the owner side of the flow.',
+      meta: 'Platform · source on GitHub',
+      href: 'https://github.com/abheeshkumaran/Rentiva',
     },
     {
       title: 'Rental Management System',
-      tag: 'Application',
-      text: 'An application to track income and expenditure and manage rentals.',
-      link: '',
+      text: 'An application to track income and expenditure and manage rentals, built for the day-to-day bookkeeping a rental business actually does.',
+      meta: 'Application · source not public',
+      href: '',
     },
     {
       title: 'Natsukashii',
-      tag: 'Website',
-      text: 'A website I designed and built from start to finish.',
-      // TODO: add the live link
-      link: '',
+      text: 'A website designed and built end to end, from layout and styling through to the deployed build.',
+      meta: 'Website · source on GitHub',
+      href: 'https://github.com/abheeshkumaran/Natsukashi_Main',
     },
   ],
 
   education: {
+    period: '2019 – 2022',
     title: 'Diploma in Automobile Engineering',
     place: 'Al-Azhar Polytechnic College, Thodupuzha',
-    period: '2019 - 2022',
   },
-
   languages: ['Malayalam', 'English', 'Tamil'],
+
+  contactNote: 'Open to project coordinator and junior project manager roles in Kochi.',
 };

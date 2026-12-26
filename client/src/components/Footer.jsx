@@ -1,15 +1,15 @@
-export default function Footer({ profile }) {
+import { profile } from '../data/profile.js';
+
+export default function Footer() {
   return (
-    <footer className="footer">
-      <div className="container footer__inner">
-        <p>
-          © {new Date().getFullYear()} {profile.name}
-        </p>
-        <p className="footer__roles">{profile.roles.join(' · ')}</p>
-        <a href="#top" className="footer__top">
-          Back to top ↑
-        </a>
-      </div>
+    <footer className="foot wrap">
+      <span>© {new Date().getFullYear()} {profile.name}</span>
+      <span>
+        {profile.title}, {profile.city}
+      </span>
+      <a href="#top" className="foot__spacer">
+        Back to top ↑
+      </a>
     </footer>
   );
 }

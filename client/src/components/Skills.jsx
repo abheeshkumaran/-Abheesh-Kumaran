@@ -1,25 +1,23 @@
-import Reveal from './Reveal.jsx';
-import SectionHeader from './SectionHeader.jsx';
+import Section from './Section.jsx';
+import { profile } from '../data/profile.js';
 
-export default function Skills({ profile }) {
+export default function Skills() {
   return (
-    <section className="section" id="skills">
-      <div className="container">
-        <SectionHeader index="03" label="Skills" title="What I bring to a team." />
-
-        <div className="skills">
-          {profile.skills.map((g, i) => (
-            <Reveal key={g.group} delay={i * 80} className="skills__row">
-              <h3 className="skills__group">{g.group}</h3>
-              <ul className="skills__list">
+    <Section id="skills" num="04" label="Skills">
+      <dl className="skills">
+        {profile.skills.map((g) => (
+          <div className="skill" key={g.group}>
+            <dt>{g.group}</dt>
+            <dd>
+              <ul className="chips">
                 {g.items.map((s) => (
                   <li key={s}>{s}</li>
                 ))}
               </ul>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
   );
 }
