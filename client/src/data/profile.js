@@ -40,7 +40,7 @@ export const profile = {
       num: '02',
       title: 'Plan',
       text:
-        'Break the work into tasks and track them in Trello: one card per piece of work, an owner and a date on each, moved along as it goes. Agree what "done" means before work starts. A plan nobody can read is not a plan.',
+        'Break the work into tasks: one card per piece of work in Trello with an owner and a date, and the board and list in Jira where the team tracks it. Agree what "done" means before work starts. A plan nobody can read is not a plan.',
     },
     {
       num: '03',
@@ -117,7 +117,7 @@ export const profile = {
       group: 'Technical',
       items: ['MERN stack', 'REST APIs', 'JavaScript', 'HTML & CSS', 'Bootstrap', 'jQuery', 'Python (Django)', 'PHP (Laravel)', 'SQL', 'PostgreSQL'],
     },
-    { group: 'Tools', items: ['Trello', 'Microsoft Excel', 'Git', 'GitHub'] },
+    { group: 'Tools', items: ['Trello', 'Jira', 'Microsoft Excel', 'Git', 'GitHub'] },
   ],
 
   // Real links only. The rental management system has no public repo, so no link.
