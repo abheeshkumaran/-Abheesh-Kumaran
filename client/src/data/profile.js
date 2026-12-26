@@ -21,8 +21,7 @@ export const profile = {
   phone: '+91 85906 89002',
   phoneHref: 'tel:+918590689002',
   github: 'https://github.com/abheeshkumaran',
-  linkedin: '', // TODO: real profile URL, e.g. https://www.linkedin.com/in/...
-  linkedinPlaceholder: '[LinkedIn URL]',
+  linkedin: 'https://www.linkedin.com/in/abheesh-kumaran-749637248/',
 
   about: [
     'I started on the build side and moved to the client side. That combination is the whole point: I can sit in a client call and then sit with the developer without losing anything in translation.',

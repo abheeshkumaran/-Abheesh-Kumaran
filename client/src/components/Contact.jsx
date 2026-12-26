@@ -22,13 +22,9 @@ export default function Contact() {
         <div className="contact__row">
           <span>LinkedIn</span>
           <span>
-            {profile.linkedin ? (
-              <a href={profile.linkedin} target="_blank" rel="noreferrer">
-                {profile.linkedin.replace(/^https?:\/\/(www\.)?/, '')}
-              </a>
-            ) : (
-              <span className="ph">{profile.linkedinPlaceholder}</span>
-            )}
+            <a href={profile.linkedin} target="_blank" rel="noreferrer">
+              {profile.linkedin.replace(/^https?:\/\/(www\.)?/, '')}
+            </a>
           </span>
         </div>
         <div className="contact__row">
