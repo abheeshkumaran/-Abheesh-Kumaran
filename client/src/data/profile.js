@@ -117,7 +117,7 @@ export const profile = {
       group: 'Technical',
       items: ['MERN stack', 'REST APIs', 'JavaScript', 'HTML & CSS', 'Bootstrap', 'jQuery', 'Python (Django)', 'PHP (Laravel)', 'SQL', 'PostgreSQL'],
     },
-    { group: 'Tools', items: ['Trello', 'Jira', 'Microsoft Excel', 'Git', 'GitHub'] },
+    { group: 'Tools', items: ['Trello', 'Jira', 'Microsoft Teams', 'Microsoft Excel', 'Git', 'GitHub'] },
   ],
 
   // Real links only. The rental management system has no public repo, so no link.
