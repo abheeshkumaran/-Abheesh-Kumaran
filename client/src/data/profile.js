@@ -49,6 +49,11 @@ export const profile = {
     },
     {
       num: '04',
+      title: 'Demo',
+      text: 'A working demo every 2-3 days, with the requirements updated after each round rather than held to the end.',
+    },
+    {
+      num: '05',
       title: 'Handover',
       text: 'Walk the client through what was built, get the sign-off in writing, hand over logins and documentation, then check back a week later for what broke.',
     },
@@ -107,7 +112,15 @@ export const profile = {
   skills: [
     {
       group: 'Running projects',
-      items: ['Team coordination', 'Client communication', 'Follow-ups', 'Task tracking', 'Requirement notes'],
+      items: [
+        'Team coordination',
+        'Client communication',
+        'Follow-ups',
+        'Task tracking',
+        'Requirement notes',
+        'Iterative delivery, demo every 2-3 days',
+        'Blockers escalated early',
+      ],
     },
     {
       group: 'Sales & marketing',

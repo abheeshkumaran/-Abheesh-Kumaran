@@ -111,6 +111,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .step__num{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--mute)}
 .step h3{font-size:1.05rem;margin:10px 0 8px;letter-spacing:-.02em}
 .step p{font-size:14.5px;line-height:1.6;color:var(--ink-soft);margin:0}
+.step:last-child{grid-column:1/-1}
 
 /* ---------- experience ---------- */
 .jobs{}
