@@ -179,7 +179,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;align-items:baseline;
   padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;
 }
-.contact__row span:first-child{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+.contact__row>span:first-child{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
 .contact__row a{border-bottom:1px solid var(--line-strong);transition:color .18s,border-color .18s}
 .contact__row a:hover,.contact__row a:focus-visible{color:var(--accent);border-bottom-color:var(--accent)}
 
